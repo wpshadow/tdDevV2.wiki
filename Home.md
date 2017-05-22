@@ -1,4 +1,4 @@
-# Herzlich willkommen beim TD Dev v2 Wiki
+# TD Dev v2 Wiki
 ### Links 
 
 
