@@ -2,7 +2,7 @@
 
 ### Worum geht's?
 
-Hier entwickle ich momentan ein komplexes neues Tower Defence System.<br>
+Ich entwickle seit ca. 2 Jahren an einem Tower Defence Spiel, bei dem ich das herkömmliche System bisheriger Spiel um einige Elemente erweitern möchte. <br>
 Dabei kommen Dinge zu tragen wie
 
 * Ressourcenmanagement
@@ -10,6 +10,10 @@ Dabei kommen Dinge zu tragen wie
 * Forschung
 * Map & Event Editor
 * und vieles mehr
+
+
+
+---
 
 ### Wieso ein zweiter Anlauf?
 
