@@ -10,6 +10,12 @@ Die notwendigen Schritte sind im Milestone [Basic Needs](https://github.com/wpsh
 
 ### Loader
 
+---
+
 ### Grafik
 
+---
+
 ### Sound
+
+---
