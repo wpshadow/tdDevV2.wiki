@@ -1,5 +1,18 @@
 # History
 
+### [basicDev003 > basicDevelopment](https://github.com/wpshadow/tdDevV2/pull/7)
+
+**28.05.2017**<br>
+Map - Size Minimum beschränkt<br>
+Map - Size Maximum beschränkt<br>
+Path - Finding Basis Map hinzugefügt<br>
+Map Ausgabe hinzugefügt
+
+---
+Oh Mein Gott! Ein zweiter Commit? Am selben Tag? Was passiert hier nur? 👍 
+
+---
+
 ### [basicDev003 > basicDevelopment](https://github.com/wpshadow/tdDevV2/pull/4)
 
 **28.05.2017**<br>
