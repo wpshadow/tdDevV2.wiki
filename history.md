@@ -1,6 +1,6 @@
 # History
 
-### [basicDev003 > basicDevelopment](https://github.com/wpshadow/tdDevV2/pull/7)
+### [mapDev001 > basicDevelopment](https://github.com/wpshadow/tdDevV2/pull/7)
 
 **28.05.2017**<br>
 Map - Size Minimum beschränkt<br>
